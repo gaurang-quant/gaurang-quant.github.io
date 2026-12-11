@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gaurang Garg | Quant Finance Portfolio</title>
+  <meta name="description" content="Portfolio of Gaurang Garg, a quantitative finance professional focused on risk management, portfolio optimization, financial modeling, and data-driven market research.">
+  <meta property="og:title" content="Gaurang Garg | Quant Finance Portfolio">
+  <meta property="og:description" content="Quantitative finance, risk management, portfolio optimization, and market analytics.">
+  <meta property="og:image" content="https://gaurang-quant.github.io/images/4.jpeg">
+  <meta property="og:url" content="https://gaurang-quant.github.io/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://gaurang-quant.github.io/">
+  <meta name="theme-color" content="#061b3a">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("portfolio-theme");
+      var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="networkCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Gaurang Garg home">
+        <span class="brand-mark">GG</span>
+        <span>Gaurang Garg</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle color theme">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+        </button>
+        <a class="button button-small button-primary" href="https://drive.google.com/file/d/1P_gMSkgmIMisSTQEOKBK_LeVRt8qzTVy/view?usp=sharing" target="_blank" rel="noopener">
+          <i class="fas fa-file-alt" aria-hidden="true"></i>
+          Resume
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">
+            <span>Quant finance</span>
+            <span>Risk analytics</span>
+            <span>Markets</span>
+          </p>
+          <h1>Hi There,<br>I am <span>Gaurang Garg</span></h1>
+          <p class="typing-line">I am into <strong id="typedText">Quantitative Finance</strong><span class="typing-cursor" aria-hidden="true"></span></p>
+          <p class="hero-summary">
+            I build financial models, risk frameworks, and data-backed market research that turn complex datasets into practical investment decisions.
+          </p>
+
+          <div class="hero-actions" aria-label="Profile links">
+            <a class="button button-primary" href="#projects">
+              <i class="fas fa-chart-line" aria-hidden="true"></i>
+              View Projects
+            </a>
+            <a class="button button-secondary" href="#contact">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i>
+              Contact Me
+            </a>
+          </div>
+
+          <div class="social-row" aria-label="Social links">
+            <a href="https://www.linkedin.com/in/gaurangumb/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a href="https://github.com/gaurang-quant" target="_blank" rel="noopener" aria-label="GitHub profile">
+              <i class="fab fa-github" aria-hidden="true"></i>
+            </a>
+            <a href="mailto:gaurang.garg001@umb.edu" aria-label="Email Gaurang">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <img src="images/4.jpeg" alt="Portrait of Gaurang Garg">
+          </div>
+          <div class="hero-stat stat-one">
+            <span>$15M</span>
+            <small>Portfolio exposure analyzed</small>
+          </div>
+          <div class="hero-stat stat-two">
+            <span>VaR</span>
+            <small>Risk modeling focus</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="signal-banner" aria-hidden="true">
+      <div class="signal-track">
+        <span>Risk Models</span>
+        <span>Portfolio Analytics</span>
+        <span>AI Engineering</span>
+        <span>Market Signals</span>
+        <span>Quant Finance</span>
+        <span>Risk Models</span>
+        <span>Portfolio Analytics</span>
+        <span>AI Engineering</span>
+        <span>Market Signals</span>
+        <span>Quant Finance</span>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-shell split-layout">
+        <div class="section-heading reveal">
+          <p class="section-kicker">About</p>
+          <h2>Quantitative finance with a builder's mindset.</h2>
+        </div>
+        <div class="about-copy reveal">
+          <p>
+            I am a quantitative finance professional focused on financial modeling, risk management, portfolio optimization, and data visualization. My work blends market intuition with statistical models, clean research workflows, and clear communication.
+          </p>
+          <p>
+            At UMass Boston, I worked on Value at Risk models, stochastic methods such as Vasicek and Black-Scholes, derivatives analytics, and algorithmic trading strategy design. Previously at Felix Advisory, I supported equity research and portfolio analysis for a $15M investment portfolio.
+          </p>
+          <div class="fact-strip" aria-label="Profile facts">
+            <div>
+              <strong>Boston, MA</strong>
+              <span>Current location</span>
+            </div>
+            <div>
+              <strong>English, Hindi, French</strong>
+              <span>Languages</span>
+            </div>
+            <div>
+              <strong>Quant, risk, data</strong>
+              <span>Core lanes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-shell">
+        <div class="section-heading section-heading-centered reveal">
+          <p class="section-kicker">Skills</p>
+          <h2><i class="fas fa-laptop-code" aria-hidden="true"></i> Skills &amp; Abilities</h2>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <i class="fab fa-python" aria-hidden="true"></i>
+            <h3>Python</h3>
+          </article>
+          <article class="skill-card reveal">
+            <i class="fas fa-database" aria-hidden="true"></i>
+            <h3>SQL</h3>
+          </article>
+          <article class="skill-card reveal">
+            <i class="fas fa-table" aria-hidden="true"></i>
+            <h3>Excel</h3>
+          </article>
+          <article class="skill-card reveal">
+            <i class="fas fa-chart-pie" aria-hidden="true"></i>
+            <h3>Power BI</h3>
+          </article>
+          <article class="skill-card reveal">
+            <i class="fas fa-chart-area" aria-hidden="true"></i>
+            <h3>Tableau</h3>
+          </article>
+          <article class="skill-card reveal">
+            <i class="fas fa-terminal" aria-hidden="true"></i>
+            <h3>Bloomberg</h3>
+          </article>
+          <article class="skill-card reveal">
+            <i class="fas fa-shield-alt" aria-hidden="true"></i>
+            <h3>Risk Management</h3>
+          </article>
+          <article class="skill-card reveal">
+            <i class="fas fa-balance-scale" aria-hidden="true"></i>
+            <h3>Portfolio Optimization</h3>
+          </article>
+          <article class="skill-card reveal">
+            <i class="fas fa-wave-square" aria-hidden="true"></i>
+            <h3>Time Series</h3>
+          </article>
+          <article class="skill-card reveal">
+            <i class="fas fa-calculator" aria-hidden="true"></i>
+            <h3>Derivatives</h3>
+          </article>
+          <article class="skill-card reveal">
+            <i class="fas fa-vial" aria-hidden="true"></i>
+            <h3>Backtesting</h3>
+          </article>
+          <article class="skill-card reveal">
+            <i class="fas fa-search-dollar" aria-hidden="true"></i>
+            <h3>Equity Research</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-shell">
+        <div class="section-topline reveal">
+          <div class="section-heading">
+            <p class="section-kicker">Projects</p>
+            <h2>Research, analytics, and trading strategy work.</h2>
+          </div>
+          <a class="text-link" href="https://github.com/gaurang-quant" target="_blank" rel="noopener">
+            See GitHub
+            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-visual var-visual" aria-hidden="true">
+              <span></span><span></span><em></em><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Risk Modeling</p>
+              <h3>Portfolio Value at Risk Engine</h3>
+              <p>Built Historical, Parametric and Monte Carlo VaR with CVaR, Kupiec backtesting, stress tests and a Streamlit dashboard, plus an Excel version for an NVIDIA, Apple and GM portfolio.</p>
+              <div class="tag-row">
+                <span>VaR / CVaR</span>
+                <span>Python</span>
+                <span>Excel</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/gaurang-quant/portfolio-risk-var-python" target="_blank" rel="noopener">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  Python repo
+                </a>
+                <a href="https://github.com/gaurang-quant/excel-value-at-risk-model" target="_blank" rel="noopener">
+                  <i class="fas fa-table" aria-hidden="true"></i>
+                  Excel model
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual chart-visual" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Econometrics</p>
+              <h3>MSFT Stock Price Evaluation</h3>
+              <p>Built a multivariable regression workflow to evaluate Microsoft stock behavior and explain price movement with statistical inputs.</p>
+              <div class="tag-row">
+                <span>Regression</span>
+                <span>Equities</span>
+                <span>Python</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual code-visual" aria-hidden="true">
+              <span>class Strategy</span>
+              <span>run_backtest()</span>
+              <span>return metrics</span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">C++</p>
+              <h3>Backtesting Trading Strategies</h3>
+              <p>Designed an object-oriented backtesting project to test strategy logic, portfolio behavior, and performance metrics.</p>
+              <div class="tag-row">
+                <span>C++</span>
+                <span>OOP</span>
+                <span>Backtesting</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual ml-visual" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">ML / Time Series</p>
+              <h3>Market Signal Modeling Lab</h3>
+              <p>Applied ARIMA, Kalman filtering, regression, and LSTM concepts to study noisy financial time series and risk signals.</p>
+              <div class="tag-row">
+                <span>Python</span>
+                <span>LSTM</span>
+                <span>Kalman</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual report-visual" aria-hidden="true">
+              <i class="fas fa-file-invoice-dollar"></i>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Portfolio Management</p>
+              <h3>American Express Long Report</h3>
+              <p>Prepared an investment research report with valuation, portfolio fit, and risk considerations for a long equity thesis.</p>
+              <div class="tag-row">
+                <span>Valuation</span>
+                <span>Research</span>
+                <span>Risk</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual signal-visual" aria-hidden="true">
+              <span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">QuantConnect</p>
+              <h3>1% Stop Loss Strategy</h3>
+              <p>Tested a SPY trading rule that enters when uninvested and exits when price moves 1% up or down from entry.</p>
+              <div class="tag-row">
+                <span>SPY</span>
+                <span>Risk control</span>
+                <span>Rules</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual reversion-visual" aria-hidden="true">
+              <span></span><span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">QuantConnect</p>
+              <h3>Open Price Reversion</h3>
+              <p>Explored mean reversion around SPY open-to-previous-close gaps to test directional entry logic.</p>
+              <div class="tag-row">
+                <span>Mean reversion</span>
+                <span>SPY</span>
+                <span>Signals</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual portfolio-visual" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">QuantConnect</p>
+              <h3>Small Cap Floating Portfolio</h3>
+              <p>Built a monthly rebalancing strategy focused on liquid small-cap selections by volume and market capitalization.</p>
+              <div class="tag-row">
+                <span>Rebalance</span>
+                <span>Small cap</span>
+                <span>Portfolio</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual report-visual recycle-visual" aria-hidden="true">
+              <i class="fas fa-recycle"></i>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Sustainability Research</p>
+              <h3>Scrap Tire Circular Economy</h3>
+              <p>Researched how the 1B+ tires scrapped each year can be turned into value through pyrolysis, rubberized asphalt, case studies and circular economy policy.</p>
+              <div class="tag-row">
+                <span>Research</span>
+                <span>Circular economy</span>
+                <span>ESG</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/gaurang-quant/sustainable-tire-recycling-research" target="_blank" rel="noopener">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  Read the report
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <div class="section-shell">
+        <div class="section-heading section-heading-centered reveal">
+          <p class="section-kicker">Experience</p>
+          <h2><i class="fas fa-briefcase" aria-hidden="true"></i> Professional Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-icon"><i class="fas fa-briefcase" aria-hidden="true"></i></div>
+            <div class="timeline-card">
+              <p class="timeline-meta">Investment Banking Analyst</p>
+              <h3>Felix Advisory</h3>
+              <p>Managed portfolio analysis for $15M in exposure, built mean-variance optimization views, evaluated volatility, beta, Sharpe ratio, Sortino ratio, and maximum drawdown, and created equity research using Bloomberg and PitchBook.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-icon"><i class="fas fa-briefcase" aria-hidden="true"></i></div>
+            <div class="timeline-card">
+              <p class="timeline-meta">Finance Admin</p>
+              <h3>South Asian Workers Center</h3>
+              <p>Supported financial management, market research, process flow analysis, invoice digitization, inventory accounting, and operational reporting to improve resource allocation.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-icon"><i class="fas fa-briefcase" aria-hidden="true"></i></div>
+            <div class="timeline-card">
+              <p class="timeline-meta">Financial and Risk Analyst Intern</p>
+              <h3>AU Small Finance Bank</h3>
+              <p>Analyzed financial statements, benchmarked bank performance against competitors, documented client benefits, and developed risk-focused insights for decision-making.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Education</p>
+          <h2>Academic foundation and certifications.</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="education-card reveal">
+            <div class="school-logo">
+              <img src="images/24.png" loading="lazy" alt="UMass Boston logo">
+            </div>
+            <div>
+              <p class="education-meta">Master's in Quantitative Finance</p>
+              <h3>University of Massachusetts Boston</h3>
+              <p>Coursework includes time series modeling, derivatives, stochastic calculus, fixed income, risk management, VaR, CVaR, stress testing, and portfolio analytics.</p>
+            </div>
+          </article>
+
+          <article class="education-card reveal">
+            <div class="school-logo school-logo-nmims">
+              <img src="images/48.png" loading="lazy" alt="NMIMS logo">
+            </div>
+            <div>
+              <p class="education-meta">Bachelor's in Finance</p>
+              <h3>Narsee Monjee Institute of Management Studies</h3>
+              <p>Studied derivatives, financial modeling, multivariate calculus, differential equations, probability theory, macroeconomics, and research methods.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="cert-panel reveal">
+          <h3>Selected Certifications</h3>
+          <div class="cert-grid">
+            <a href="https://drive.google.com/file/d/1B8DncnG9LVmE7DhJIyEZCfyHeLmGjqVM/view?usp=drive_link" target="_blank" rel="noopener">Bloomberg Certificate</a>
+            <a href="https://drive.google.com/file/d/1ZlD8hybqB9Ayga9IzqiHv9ZnErFhO4bN/view?usp=drive_link" target="_blank" rel="noopener">Bloomberg ESG Certificate</a>
+            <a href="https://drive.google.com/file/d/15n-GmPPu-bVdeJ6AoBdIfvNUhVknnlvB/view?usp=drive_link" target="_blank" rel="noopener">Data Analysis in Excel</a>
+            <a href="https://drive.google.com/file/d/1GCGKSk7PGxZdjZ3IlRmYTyy-4Tk4F2tw/view?usp=drive_link" target="_blank" rel="noopener">Options Trading in Excel</a>
+            <a href="https://drive.google.com/file/d/1h_FSqMyT4SdzjO21qBybK1G_lfK0PeN3/view?usp=drive_link" target="_blank" rel="noopener">Introduction to Power BI</a>
+            <a href="https://drive.google.com/file/d/1c4sK0kBaOY4KbdWAcVaoQBDgfN5HTypA/view?usp=drive_link" target="_blank" rel="noopener">Advanced SQL</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section competitions-section" id="competitions">
+      <div class="section-shell">
+        <div class="section-topline reveal">
+          <div class="section-heading">
+            <p class="section-kicker">Competitions &amp; Beyond</p>
+            <h2>Competitive work and interests outside the desk.</h2>
+          </div>
+        </div>
+
+        <div class="tile-grid">
+          <a class="interest-tile reveal" href="https://drive.google.com/file/d/1b0_1dZe7g-MlcqqRYFg6qGiFbDXDIHj8/view?usp=drive_link" target="_blank" rel="noopener">
+            <img src="images/32.gif" alt="" loading="lazy" decoding="async">
+            <span>CFA Research Challenge</span>
+          </a>
+          <article class="interest-tile reveal">
+            <img src="images/28.webp" alt="" loading="lazy" decoding="async">
+            <span>Bloomberg Competitions</span>
+          </article>
+          <article class="interest-tile reveal">
+            <img src="images/16.gif" alt="" loading="lazy" decoding="async">
+            <span>Basketball</span>
+          </article>
+          <article class="interest-tile reveal">
+            <img src="images/44.gif" alt="" loading="lazy" decoding="async">
+            <span>Boxing</span>
+          </article>
+          <article class="interest-tile reveal">
+            <img src="images/47.gif" alt="" loading="lazy" decoding="async">
+            <span>Hiking</span>
+          </article>
+          <article class="interest-tile reveal">
+            <img src="images/46.gif" alt="" loading="lazy" decoding="async">
+            <span>Guitar</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-shell contact-shell">
+        <div class="contact-copy reveal">
+          <p class="section-kicker">Get in touch</p>
+          <h2>Let's talk about markets, models, and meaningful work.</h2>
+          <p>Open to roles and collaborations in quantitative finance, risk analytics, portfolio research, and data-driven investment workflows.</p>
+
+          <div class="contact-methods">
+            <a href="mailto:gaurang.garg001@umb.edu">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+              gaurang.garg001@umb.edu
+            </a>
+            <a href="tel:+16232876322">
+              <i class="fas fa-phone" aria-hidden="true"></i>
+              +1 (623) 287-6322
+            </a>
+            <span>
+              <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+              Boston, MA
+            </span>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="button button-primary" type="submit">
+            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+            Send Message
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-shell">
+      <p>&copy; <span id="year"></span> Gaurang Garg</p>
+      <div class="footer-links">
+        <a href="https://github.com/gaurang-quant" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/gaurangumb/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:gaurang.garg001@umb.edu">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="chat-toggle" id="chatToggle" type="button" aria-label="Open portfolio chatbot" aria-expanded="false" aria-controls="chatPanel">
+    <i class="fas fa-comment-dots" aria-hidden="true"></i>
+  </button>
+
+  <aside class="chat-panel" id="chatPanel" aria-label="Portfolio chatbot" hidden>
+    <div class="chat-header">
+      <div>
+        <strong>Gaurang's AI Bot</strong>
+        <small>Portfolio assistant</small>
+      </div>
+      <button class="icon-button" id="chatClose" type="button" aria-label="Close chatbot">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="chat-log" id="chatLog" aria-live="polite">
+      <div class="chat-message bot">Hi. Ask me about Gaurang's AI/ML fit, quant projects, skills, experience, education, resume, or contact details.</div>
+    </div>
+    <div class="chat-suggestions" id="chatSuggestions" aria-label="Suggested chatbot questions">
+      <button type="button" data-question="Can he join an AI engineering team?">AI team fit</button>
+      <button type="button" data-question="What AI or ML projects does he have?">AI/ML proof</button>
+      <button type="button" data-question="Summarize him for a recruiter.">Recruiter summary</button>
+      <button type="button" data-question="How can I contact him?">Contact</button>
+    </div>
+    <form class="chat-form" id="chatForm">
+      <input id="chatInput" type="text" placeholder="Ask about AI fit, projects, skills..." autocomplete="off" aria-label="Ask the portfolio chatbot">
+      <button type="submit" aria-label="Send question">
+        <i class="fas fa-paper-plane" aria-hidden="true"></i>
+      </button>
+    </form>
+  </aside>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
